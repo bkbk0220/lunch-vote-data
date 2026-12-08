@@ -1,6 +1,5 @@
 {
   "restaurants": [
-    "[치킨] 홀썸치킨",
     "[구워주는 고기] 푸에르코"
   ],
   "members": [
@@ -19,10 +18,9 @@
   "votes": {
     "한지호": []
   },
-  "version": 247,
+  "version": 248,
   "title": "성과보상실 연말 저녁 회식 🥳",
   "urls": {
-    "[치킨] 홀썸치킨": "https://naver.me/FTXwfpn8",
     "[구워주는 고기] 푸에르코": "https://naver.me/5CW7fyEO"
   }
 }
