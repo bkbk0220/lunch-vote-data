@@ -1,6 +1,5 @@
 {
   "restaurants": [
-    "[한식] 손에손잡고",
     "[한식] 청담보리가",
     "[양식] 라디오베이",
     "[이자카야] 야키토리잔잔",
@@ -26,11 +25,10 @@
     "한지호": [],
     "장혁민": []
   },
-  "version": 276,
+  "version": 277,
   "title": "성과보상실 연말 저녁 회식 🎅",
   "urls": {
     "[한식] 청담보리가": "https://naver.me/GUmpBi1Q",
-    "[한식] 손에손잡고": "https://naver.me/xyTipc4Z",
     "[양식] 라디오베이": "https://naver.me/xOxHMrkN",
     "[이자카야] 야키토리잔잔": "https://naver.me/5bVsWge4",
     "[펍] 탭퍼블릭": "https://naver.me/5oE5ADvH",
