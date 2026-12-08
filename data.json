@@ -1,5 +1,7 @@
 {
-  "restaurants": [],
+  "restaurants": [
+    "폭포맥주"
+  ],
   "members": [
     "한지호",
     "장혁민",
@@ -16,7 +18,7 @@
   "votes": {
     "한지호": []
   },
-  "version": 249,
+  "version": 250,
   "title": "성과보상실 연말 저녁 회식 🥳",
   "urls": {}
 }
